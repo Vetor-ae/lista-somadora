@@ -1,0 +1,14 @@
+C:\Users\vitor\OneDrive\Documentos\Projetos_C#\Manipulacao_lista\bin\Debug\net9.0\Manipulacao_lista.exe
+C:\Users\vitor\OneDrive\Documentos\Projetos_C#\Manipulacao_lista\bin\Debug\net9.0\Manipulacao_lista.deps.json
+C:\Users\vitor\OneDrive\Documentos\Projetos_C#\Manipulacao_lista\bin\Debug\net9.0\Manipulacao_lista.runtimeconfig.json
+C:\Users\vitor\OneDrive\Documentos\Projetos_C#\Manipulacao_lista\bin\Debug\net9.0\Manipulacao_lista.dll
+C:\Users\vitor\OneDrive\Documentos\Projetos_C#\Manipulacao_lista\bin\Debug\net9.0\Manipulacao_lista.pdb
+C:\Users\vitor\OneDrive\Documentos\Projetos_C#\Manipulacao_lista\obj\Debug\net9.0\Manipulacao_lista.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vitor\OneDrive\Documentos\Projetos_C#\Manipulacao_lista\obj\Debug\net9.0\Manipulacao_lista.AssemblyInfoInputs.cache
+C:\Users\vitor\OneDrive\Documentos\Projetos_C#\Manipulacao_lista\obj\Debug\net9.0\Manipulacao_lista.AssemblyInfo.cs
+C:\Users\vitor\OneDrive\Documentos\Projetos_C#\Manipulacao_lista\obj\Debug\net9.0\Manipulacao_lista.csproj.CoreCompileInputs.cache
+C:\Users\vitor\OneDrive\Documentos\Projetos_C#\Manipulacao_lista\obj\Debug\net9.0\Manipulacao_lista.dll
+C:\Users\vitor\OneDrive\Documentos\Projetos_C#\Manipulacao_lista\obj\Debug\net9.0\refint\Manipulacao_lista.dll
+C:\Users\vitor\OneDrive\Documentos\Projetos_C#\Manipulacao_lista\obj\Debug\net9.0\Manipulacao_lista.pdb
+C:\Users\vitor\OneDrive\Documentos\Projetos_C#\Manipulacao_lista\obj\Debug\net9.0\Manipulacao_lista.genruntimeconfig.cache
+C:\Users\vitor\OneDrive\Documentos\Projetos_C#\Manipulacao_lista\obj\Debug\net9.0\ref\Manipulacao_lista.dll
